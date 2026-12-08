@@ -18,4 +18,4 @@ RUN pip install --no-cache-dir -r requirements.txt \
 
 COPY payu3.py payu3_api.py ./
 
-CMD ["sh", "-c", "xvfb-run -a --server-args='-screen 0 1366x768x24' python payu3_api.py --host 0.0.0.0 --port ${PORT:-9400}"]
+CMD ["sh", "-c", "xvfb-run -a --server-args='-screen 0 1280x720x16' python payu3_api.py --host 0.0.0.0 --port ${PORT:-9400}"]

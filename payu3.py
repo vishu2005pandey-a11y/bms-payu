@@ -410,6 +410,10 @@ async def _launch(proxy_url: str):
             "--metrics-recording-only",
             "--no-first-run",
             "--mute-audio",
+            "--disable-extensions",
+            "--disable-software-rasterizer",
+            "--renderer-process-limit=1",
+            "--js-flags=--max-old-space-size=192",
             "--disable-features=Translate,MediaRouter,OptimizationHints",
         ],
     )
