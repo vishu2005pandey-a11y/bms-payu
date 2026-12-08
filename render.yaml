@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: bms-payu-api
+    runtime: docker
+    plan: free
+    healthCheckPath: /
+    envVars:
+      - key: BMS_API_KEY
+        value: ladle
+      - key: BMS_MAX_CONCURRENCY
+        value: "1"
